@@ -13,7 +13,7 @@ Or install one directly, without tapping first: `brew install manuelebeh/tap/<na
 
 | Name | What it is | Install | Status |
 | --- | --- | --- | --- |
-| [TidyMac](https://github.com/manuelebeh/TidyMac) | A free, open source Mac cleaner | `brew install --cask manuelebeh/tap/tidymac` for the app, `brew install manuelebeh/tap/tidymac` for the command line tool alone (one or the other) | No stable release yet: nothing to install until the first one. Release candidates are not published here, see the [releases page](https://github.com/manuelebeh/TidyMac/releases) |
+| [TidyMac](https://github.com/manuelebeh/TidyMac) | A free, open source Mac cleaner | `brew install --cask manuelebeh/tap/tidymac` for the app, `brew install manuelebeh/tap/tidymac` for the command line tool alone (one or the other) | Stable releases only. Release candidates are not published here, see the [releases page](https://github.com/manuelebeh/TidyMac/releases) |
 
 ## How it is laid out
 
